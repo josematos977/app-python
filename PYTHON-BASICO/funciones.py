@@ -1,3 +1,10 @@
+"""Una función en Python es un bloque de código reutilizable que solo se ejecuta cuando es
+ llamado. Sirve para organizar, modularizar y evitar la repetición de código en tus
+  programas.Sintaxis BásicaPara crear una función se utiliza la palabra reservada def,
+   seguida del nombre de la función, paréntesis con o sin parámetros, y dos puntos. 
+   El código de la función debe ir indentado."""
+
+
 def saludo():
     print("Hola a todos")
 
